@@ -18,7 +18,7 @@ body {
 
 .hero {
     height: 100vh;
-    background: url("images/barber-shop.jpg") center center/cover;
+    background: url("./img/barber-shop.jpg") center center/cover;
     position: relative;
 }
 
